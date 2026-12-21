@@ -1,0 +1,27 @@
+{
+	"name": "tgr_storage_event_new",
+	"properties": {
+		"annotations": [],
+		"runtimeState": "Started",
+		"pipelines": [
+			{
+				"pipelineReference": {
+					"referenceName": "pl_file_event",
+					"type": "PipelineReference"
+				},
+				"parameters": {
+					"file_name": "@triggerBody().fileName"
+				}
+			}
+		],
+		"type": "BlobEventsTrigger",
+		"typeProperties": {
+			"blobPathBeginsWith": "/source/blobs/source folder",
+			"ignoreEmptyBlobs": true,
+			"scope": "/subscriptions/633d37df-4cc3-41b8-abd9-ed86a200a2ae/resourceGroups/myproject2/providers/Microsoft.Storage/storageAccounts/ashishprojectstorage1",
+			"events": [
+				"Microsoft.Storage.BlobCreated"
+			]
+		}
+	}
+}

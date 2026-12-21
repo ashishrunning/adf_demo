@@ -1,0 +1,39 @@
+{
+	"name": "pl-demo",
+	"properties": {
+		"activities": [
+			{
+				"name": "read_customer_table",
+				"type": "Lookup",
+				"dependsOn": [],
+				"policy": {
+					"timeout": "0.12:00:00",
+					"retry": 0,
+					"retryIntervalInSeconds": 30,
+					"secureOutput": false,
+					"secureInput": false
+				},
+				"userProperties": [],
+				"typeProperties": {
+					"source": {
+						"type": "AzureSqlSource",
+						"queryTimeout": "02:00:00",
+						"partitionOption": "None"
+					},
+					"dataset": {
+						"referenceName": "ds_sql_db",
+						"type": "DatasetReference",
+						"parameters": {
+							"schema": "Abc",
+							"table_name": "Abc"
+						}
+					},
+					"firstRowOnly": false
+				}
+			}
+		],
+		"annotations": [],
+		"lastPublishTime": "2026-12-19T09:11:46Z"
+	},
+	"type": "Microsoft.DataFactory/factories/pipelines"
+}

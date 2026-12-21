@@ -1,0 +1,22 @@
+{
+	"name": "ashish-adf-project1",
+	"properties": {
+		"globalParameters": {
+			"emailid": {
+				"type": "string",
+				"value": "aashishsambre@gmail.com"
+			}
+		},
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "41f1bb1c-0e05-4b0f-86c4-27ee842e815f",
+		"tenantId": "464f4835-ea16-43d3-85f5-5c93eb792258"
+	}
+}
