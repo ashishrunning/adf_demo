@@ -5,9 +5,6 @@
 		"factoryName": {
 			"value": "ashish-adf-project1"
 		},
-		"ls_sql_connection_password": {
-			"value": ""
-		},
 		"ls_adls_properties_typeProperties_url": {
 			"value": "https://ashishprojectstorage1.dfs.core.windows.net/"
 		},
@@ -25,6 +22,9 @@
 		},
 		"tgr_storage_event_new_properties_typeProperties_scope": {
 			"value": "/subscriptions/633d37df-4cc3-41b8-abd9-ed86a200a2ae/resourceGroups/myproject2/providers/Microsoft.Storage/storageAccounts/ashishprojectstorage1"
+		},
+		"KV_demo_properties_typeProperties_baseUrl": {
+			"value": "https://myprojectkey1.vault.azure.net/"
 		},
 		"containerUri": {
 			"value": ""
