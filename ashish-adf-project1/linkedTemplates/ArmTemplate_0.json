@@ -109,6 +109,7 @@
 					},
 					{
 						"name": "prepare_email_subject",
+						"description": "hellow ",
 						"type": "SetVariable",
 						"dependsOn": [],
 						"policy": {
