@@ -1,0 +1,30 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "ashish-adf-project1"
+		},
+		"ls_sql_connection_password": {
+			"value": ""
+		},
+		"ls_adls_properties_typeProperties_url": {
+			"value": "https://ashishprojectstorage1.dfs.core.windows.net/"
+		},
+		"ls_sql_connection_properties_typeProperties_server": {
+			"value": "ashish-project-server.database.windows.net"
+		},
+		"ls_sql_connection_properties_typeProperties_database": {
+			"value": "demo_sql_db"
+		},
+		"ls_sql_connection_properties_typeProperties_userName": {
+			"value": "Ashish"
+		},
+		"tgr_storage_event_new_properties_pl_file_event_parameters_file_name": {
+			"value": "@triggerBody().fileName"
+		},
+		"tgr_storage_event_new_properties_typeProperties_scope": {
+			"value": "/subscriptions/633d37df-4cc3-41b8-abd9-ed86a200a2ae/resourceGroups/myproject2/providers/Microsoft.Storage/storageAccounts/ashishprojectstorage1"
+		}
+	}
+}
